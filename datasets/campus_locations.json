@@ -1,0 +1,108 @@
+{
+  "operations_office": "OPS",
+  "delivery_stops": [
+    "OPS",
+    "LIB",
+    "LAB",
+    "HOSTEL",
+    "SPORTS",
+    "AUD"
+  ],
+  "locations": [
+    {
+      "id": "OPS",
+      "name": "Operations Office"
+    },
+    {
+      "id": "LIB",
+      "name": "Central Library"
+    },
+    {
+      "id": "LAB",
+      "name": "Computer Lab"
+    },
+    {
+      "id": "HOSTEL",
+      "name": "Student Hostel"
+    },
+    {
+      "id": "SPORTS",
+      "name": "Sports Complex"
+    },
+    {
+      "id": "AUD",
+      "name": "Auditorium"
+    },
+    {
+      "id": "CAF",
+      "name": "Cafeteria"
+    }
+  ],
+  "connections": [
+    {
+      "from": "OPS",
+      "to": "LIB",
+      "distance": 4
+    },
+    {
+      "from": "OPS",
+      "to": "LAB",
+      "distance": 6
+    },
+    {
+      "from": "OPS",
+      "to": "HOSTEL",
+      "distance": 7
+    },
+    {
+      "from": "LIB",
+      "to": "LAB",
+      "distance": 2
+    },
+    {
+      "from": "LIB",
+      "to": "AUD",
+      "distance": 5
+    },
+    {
+      "from": "LIB",
+      "to": "CAF",
+      "distance": 3
+    },
+    {
+      "from": "LAB",
+      "to": "SPORTS",
+      "distance": 5
+    },
+    {
+      "from": "LAB",
+      "to": "CAF",
+      "distance": 4
+    },
+    {
+      "from": "HOSTEL",
+      "to": "SPORTS",
+      "distance": 3
+    },
+    {
+      "from": "HOSTEL",
+      "to": "AUD",
+      "distance": 6
+    },
+    {
+      "from": "SPORTS",
+      "to": "AUD",
+      "distance": 4
+    },
+    {
+      "from": "SPORTS",
+      "to": "CAF",
+      "distance": 5
+    },
+    {
+      "from": "AUD",
+      "to": "CAF",
+      "distance": 2
+    }
+  ]
+}

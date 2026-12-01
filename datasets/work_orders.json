@@ -1,0 +1,46 @@
+{
+  "work_orders": [
+    {
+      "id": "WO-104",
+      "title": "Repair hostel water cooler",
+      "priority": 4,
+      "estimated_minutes": 45
+    },
+    {
+      "id": "WO-101",
+      "title": "Replace lab network switch",
+      "priority": 5,
+      "estimated_minutes": 70
+    },
+    {
+      "id": "WO-108",
+      "title": "Restock library stationery",
+      "priority": 2,
+      "estimated_minutes": 25
+    },
+    {
+      "id": "WO-103",
+      "title": "Inspect sports lighting",
+      "priority": 3,
+      "estimated_minutes": 50
+    },
+    {
+      "id": "WO-106",
+      "title": "Fix auditorium projector",
+      "priority": 5,
+      "estimated_minutes": 35
+    },
+    {
+      "id": "WO-109",
+      "title": "Cafeteria notice-board update",
+      "priority": 1,
+      "estimated_minutes": 20
+    },
+    {
+      "id": "WO-102",
+      "title": "Check hostel fire doors",
+      "priority": 4,
+      "estimated_minutes": 30
+    }
+  ]
+}

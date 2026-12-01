@@ -1,0 +1,40 @@
+{
+  "capacity": 18,
+  "items": [
+    {
+      "name": "Network cable kit",
+      "weight": 5,
+      "value": 12
+    },
+    {
+      "name": "First-aid refill pack",
+      "weight": 4,
+      "value": 10
+    },
+    {
+      "name": "Tool set",
+      "weight": 7,
+      "value": 16
+    },
+    {
+      "name": "LED lamp box",
+      "weight": 6,
+      "value": 14
+    },
+    {
+      "name": "Stationery bundle",
+      "weight": 3,
+      "value": 6
+    },
+    {
+      "name": "Safety sign pack",
+      "weight": 2,
+      "value": 7
+    },
+    {
+      "name": "Projector adapter kit",
+      "weight": 4,
+      "value": 9
+    }
+  ]
+}
